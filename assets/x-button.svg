@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="98" height="36" viewBox="0 0 98 36">
+  <rect x="1" y="1" width="96" height="34" rx="17" fill="#0c111b" stroke="#9293c7" stroke-width="1.5"/>
+  <path fill="#f4f6ff" transform="translate(17 11) scale(.5833)" d="M18.9 0h3.7l-8.1 9.2L24 24h-7.5l-5.9-8.7L3 24H0l8.9-10.2L0 0h7.7L13 8zm-1.3 21.6h2L6.5 2.3H4.3z"/>
+  <text x="39" y="18.5" dominant-baseline="central" fill="#f4f6ff" font-family="system-ui, sans-serif" font-size="12" font-weight="600">X.com</text>
+</svg>
