@@ -2,17 +2,17 @@
   <img src="assets/profile-banner.svg" width="100%" alt="">
 </p>
 
-<h1 align="center">Merhaba, ben Rıfat 👋</h1>
+<h1 align="center">Hi, I’m Rıfat! 👋</h1>
 
 <p align="center">
-  <strong>Bilgisayar Mühendisliği · BU</strong><br>
-  İstanbul, Türkiye
+  I study computer engineering at BU.<br>
+  I live in Istanbul, Türkiye.
 </p>
 
 <p align="center">
-  Bu profilde üzerinde çalıştığım projeleri ve öğrendiklerimi paylaşacağım.
+  I will share my projects and what I learn here.
 </p>
 
 <p align="center">
-  <a href="https://x.com/rifatrahvali">X’te @rifatrahvali</a>
+  <a href="https://x.com/rifatrahvali">Find me on X</a>
 </p>
