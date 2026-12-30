@@ -9,6 +9,7 @@
 </p>
 
 <p align="center">
+  <a href="https://rifatrahvali.vercel.app/">Web</a>
   <a href="https://www.linkedin.com/in/rifatrahvali/"><img src="assets/linkedin-button.svg" width="114" height="36" alt="LinkedIn"></a>
   <a href="https://x.com/rifatrahvali"><img src="assets/x-button.svg" width="98" height="36" alt="X.com"></a>
 </p>
